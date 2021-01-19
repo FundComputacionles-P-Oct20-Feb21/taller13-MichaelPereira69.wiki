@@ -1,0 +1,3 @@
+Generar un cuadro sinóptico sobre las versiones de Windows a lo largo de la historia.
+![Historia de Windows ](https://github.com/FundComputacionles-P-Oct20-Feb21/taller13-MichaelPereira69/blob/main/WhatsApp%20Image%202021-01-19%20at%2011.40.38%20AM.jpeg)
+![](https://github.com/FundComputacionles-P-Oct20-Feb21/taller13-MichaelPereira69/blob/main/WhatsApp%20Image%202021-01-19%20at%2011.40.47%20AM.jpeg)
